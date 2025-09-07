@@ -1,0 +1,41 @@
+.attendance {
+    padding: 20px;
+  }
+  
+  .attendance-list {
+    margin-top: 30px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  th {
+    background: #f8f9fa;
+    font-weight: bold;
+  }
+  
+  .status {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  
+  .status.on-time {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  .status.late {
+    background: #f8d7da;
+    color: #721c24;
+  }
